@@ -16,7 +16,7 @@ https://fdnd.directus.app/items/person/?sort=name
 ```
 Hier vertelt `sort=name` de API dat je de resultaten gesorteerd wil zien op basis van de `property name`.
 
-<img width="300" alt="Scherm­afbeelding 2025-02-11 om 00 00 41" src="https://github.com/user-attachments/assets/f906f7e6-5285-4edb-8f2d-29c6be777afb" />
+<img width="600" alt="Scherm­afbeelding 2025-02-11 om 00 00 41" src="https://github.com/user-attachments/assets/f906f7e6-5285-4edb-8f2d-29c6be777afb" />
 
 
 ## `Sorteren`
