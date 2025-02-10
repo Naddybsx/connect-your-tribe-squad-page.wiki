@@ -47,6 +47,8 @@ Om te weten wie het oudst of het jongst is, kan je sorteren op de property `birt
 ```Ruby
 https://fdnd.directus.app/items/person/?sort=birthdate
 ```
+<img width="600" alt="Scherm­afbeelding 2025-02-11 om 00 03 28" src="https://github.com/user-attachments/assets/20406e82-0dc4-4e56-b3e1-4d8c9128d265" />
+
 Door een minteken` (-)` voor je property te zetten kan je de volgorde omdraaien!
 
 ```Ruby
@@ -67,6 +69,8 @@ Als je wilt weten welke personen als favoriete HTML tag body hebben ingevuld geb
 https://fdnd.directus.app/items/person/?filter={"fav_tag":"<body>"}
 ```
 Dit zorgt ervoor dat je alleen de personen ziet met body als favoriete tag.
+<img width="1280" alt="Scherm­afbeelding 2025-02-11 om 00 07 32" src="https://github.com/user-attachments/assets/94c14d52-e47d-4a0f-bcf2-8bf40daacfcd" />
+
 
 - `Filteren op kleur:`
 Stel dat je wilt filteren op de favoriete kleur rood, dan moet je de volledige kleurcode meegeven. Omdat het # karakter niet rechtsreeks in de URL kan, vervang je het door `%23`. Bijvoorbeeld, als de kleurcode voor rood #FF0000 is:
@@ -83,6 +87,8 @@ Je kan ook complexere filters toepassen. Bijvoorbeeld, als je alle personen wilt
 https://fdnd.directus.app/items/person/?filter={"name":{"_starts_with":"K"}}
 ```
 De operator `_starts_with` zorgt ervoor dat de API alleen data teruggeeft waar de name begint met "K".
+<img width="600" alt="Scherm­afbeelding 2025-02-11 om 00 10 13" src="https://github.com/user-attachments/assets/6359938b-f023-466d-baf9-31f3138198c7" />
+
 
 De [Directus filter rules documentatie](https://directus.io/docs/guides/connect/filter-rules) beschrijft dat je met verschillende operatoren zoals _ends_width, _contains, _eq en andere de filtering kan afstemmen.
 
@@ -98,12 +104,15 @@ De [Directus filter rules documentatie](https://directus.io/docs/guides/connect/
 https://fdnd.directus.app/items/person/?search=frisbee
 ```
 Dit zorgt ervoor dat alle velden doorzocht worden naar het woord frisbee.
+<img width="600" alt="Scherm­afbeelding 2025-02-11 om 00 11 44" src="https://github.com/user-attachments/assets/8dabaa9c-cd56-4c27-9237-25b3518e278a" />
+
 
 - `Zoeken op naam:`
 Als ik op mijn eigen naam wil zoeken, vervang ik frisbee door Nadira
 ```Ruby
 https://fdnd.directus.app/items/person/?search=Nadira
 ```
+<img width="600" alt="Scherm­afbeelding 2025-02-11 om 00 13 20" src="https://github.com/user-attachments/assets/fef0b735-f152-48db-af38-a8a161763db3" />
 
 ***
 ## `Het combineren van sorteren, filteren en zoeken`
@@ -119,3 +128,4 @@ Stel je wilt:
 ```Ruby
 https://fdnd.directus.app/items/person/?sort=name&filter={"name":{"_starts_with":"K"}}&search=frontend
 ```
+<img width="600" alt="Scherm­afbeelding 2025-02-11 om 00 14 38" src="https://github.com/user-attachments/assets/e1dd01d1-ac8f-4572-a93c-5a0eb9580eb5" />
