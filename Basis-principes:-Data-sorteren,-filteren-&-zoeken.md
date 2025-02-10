@@ -4,7 +4,7 @@
 - [Directus: Filter Rules](https://directus.io/docs/guides/connect/filter-rules)
 - [Directus: Zoeken](https://directus.io/docs/guides/connect/query-parameters#search)
 ***
-## Wat zijn query parameters?
+## `Wat zijn query parameters?`
 [Wiki documentatie: parameters & hoe werkt het (week 1)](https://github.com/Naddybsx/connect-your-tribe-profile-card/wiki/Basis-principes:-Data...)
 
 Een query parameter is een stukje data dat je aan het einde van een URL koppelt, zodat je de API kan vertellen hoe je je data wil ontvangen. Dit kan je doen door de parameter toe te voegen na een vraagteken (?). Als je meerdere parameters wilt gebruiken, scheid je die met een ampersand (&).
@@ -16,7 +16,7 @@ https://fdnd.directus.app/items/person/?sort=name
 ```
 Hier vertelt sort=name de API dat je de resultaten gesorteerd wil zien op basis van de property name.
 
-## Sorteren
+## `Sorteren`
 ### Wat betekent sorteren?
 Sorteren betekent dat je de volgorde waarin de data wordt weergegeven kan aanpassen. Je kan bijvoorbeeld kiezen voor een alfabetische volgorde of op datum sorteren. Dit is handig als je snel inzicht wil krijgen in wie bovenaan of onderaan een lijst staan.
 
@@ -52,7 +52,7 @@ https://fdnd.directus.app/items/person/?sort=-birthdate
 [Directus documentatie sorteren (-)](https://directus.io/docs/guides/connect/query-parameters#sort)
 ***
 
-## Filteren
+## `Filteren`
 ### Wat betekent filteren?
 Filteren houdt in dat ik de resultaten kan beperken tot een subset van de data die voldoet aan bepaalde voorwaarden. In Directus geef je dit op als een JSON string via de filter query parameter.
 
@@ -85,7 +85,7 @@ De [Directus filter rules documentatie](https://directus.io/docs/guides/connect/
 
 ***
 
-## Zoeken
+## `Zoeken`
 ### Wat betekent zoeken?
 zoeken is een manier om snel data te vinden door een zoekterm mee te geven die in alle velden van de data worden doorzocht. Dit is ideaal als je niet precies weet welk veld de informatie bevat die je zoekt.
 
