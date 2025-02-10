@@ -8,7 +8,7 @@ Een query parameter is een stukje data dat je aan het einde van een URL koppelt,
 
 voorbeeld:
 
-```Server.js
+```Ruby
 https://fdnd.directus.app/items/person/?sort=name
 ```
 Hier vertelt sort=name de API dat je de resultaten gesorteerd wil zien op basis van de property name.
