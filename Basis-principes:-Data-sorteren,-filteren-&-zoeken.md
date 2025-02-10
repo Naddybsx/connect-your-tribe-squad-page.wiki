@@ -1,8 +1,8 @@
 # Basis principes: Data sorteren, filteren en zoeken met API query parameters
-[Directus documentatie over query parameters](https://directus.io/docs/guides/connect/query-parameters#sort)
-[Directus: Sorteren](https://directus.io/docs/guides/connect/query-parameters#sort)
-[Directus: Filter Rules](https://directus.io/docs/guides/connect/filter-rules)
-[Directus: Zoeken](https://directus.io/docs/guides/connect/query-parameters#search)
+- [Directus documentatie over query parameters](https://directus.io/docs/guides/connect/query-parameters#sort)
+- [Directus: Sorteren](https://directus.io/docs/guides/connect/query-parameters#sort)
+- [Directus: Filter Rules](https://directus.io/docs/guides/connect/filter-rules)
+- [Directus: Zoeken](https://directus.io/docs/guides/connect/query-parameters#search)
 ***
 ## Wat zijn query parameters?
 [Wiki documentatie: parameters & hoe werkt het (week 1)](https://github.com/Naddybsx/connect-your-tribe-profile-card/wiki/Basis-principes:-Data...)
