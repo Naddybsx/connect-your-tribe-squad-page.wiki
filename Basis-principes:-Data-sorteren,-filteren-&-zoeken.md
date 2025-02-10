@@ -1,5 +1,8 @@
 # Basis principes: Data sorteren, filteren en zoeken met API query parameters
 [Directus documentatie over query parameters](https://directus.io/docs/guides/connect/query-parameters#sort)
+[Directus: Sorteren](https://directus.io/docs/guides/connect/query-parameters#sort)
+[Directus: Filter Rules](https://directus.io/docs/guides/connect/filter-rules)
+[Directus: Zoeken](https://directus.io/docs/guides/connect/query-parameters#search)
 ***
 ## Wat zijn query parameters?
 [Wiki documentatie: parameters & hoe werkt het (week 1)](https://github.com/Naddybsx/connect-your-tribe-profile-card/wiki/Basis-principes:-Data...)
@@ -20,29 +23,30 @@ Sorteren betekent dat je de volgorde waarin de data wordt weergegeven kan aanpas
 ### Hoe pas je sortering toe in Directus?
 Directus maakt het makkelijk om te sorteren via de sort query parameter. Je geeft de naam van het veld mee waarop gesorteerd moet worden.
 
-Standaard sortering:
+- Standaard sortering:
 Wanneer je de url opent, wordt de data getoond in de standaard volgorde.
 
-```Server.js
+```Ruby
 https://fdnd.directus.app/items/person/
 ```
 
-Alfabetische sorteren op naam:
+- Alfabetische sorteren op naam:
 Als je de URL aanpast naar
-```
+
+```Ruby
 https://fdnd.directus.app/items/person/?sort=name
 ```
 dan wordt de lijst alfabetisch gesorteerd op de name. Hierdoor komt de persoon wiens naam als eerste komt in de alfabetische volgorde bovenaan te staan.
 
-Sorteren op geboortedatum:
+- Sorteren op geboortedatum:
 Om te weten wie het oudst of het jongst is, kan je sorteren op de property birthdate.
 
-```server.js
+```Ruby
 https://fdnd.directus.app/items/person/?sort=birthdate
 ```
 Door een minteken (-) voor je property te zetten kan je de volgorde omdraaien!
 
-```Server.js
+```Ruby
 https://fdnd.directus.app/items/person/?sort=-birthdate
 ```
 [Directus documentatie sorteren (-)](https://directus.io/docs/guides/connect/query-parameters#sort)
@@ -52,11 +56,11 @@ https://fdnd.directus.app/items/person/?sort=-birthdate
 ### Wat betekent filteren?
 Filteren houdt in dat ik de resultaten kan beperken tot een subset van de data die voldoet aan bepaalde voorwaarden. In Directus geef je dit op als een JSON string via de filter query parameter.
 
-### Hoe pas ik de filter toe?
+### Hoe pas ik de filter toe in Directus?
 - Filteren op een specifieke waarde:
 Als je wilt weten welke personen als favoriete HTML tag body hebben ingevuld gebruik je:
 
-```Server.js
+```Ruby
 https://fdnd.directus.app/items/person/?filter={"fav_tag":"<body>"}
 ```
 Dit zorgt ervoor dat je alleen de personen ziet met body als favoriete tag.
@@ -64,7 +68,7 @@ Dit zorgt ervoor dat je alleen de personen ziet met body als favoriete tag.
 - Filteren op kleur:
 Stel dat je wilt filteren op de favoriete kleur rood, dan moet je de volledige kleurcode meegeven. Omdat het # karakter niet rechtsreeks in de URL kan, vervang je het door %23. Bijvoorbeeld, als de kleurcode voor rood #FF0000 is:
 
-```Server.js
+```Ruby
 https://fdnd.directus.app/items/person/?filter={"fav_color":"%23FF0000"}
 ```
 Hierdoor krijg je alle personen met die kleurcode als favoriete kleur.
@@ -72,7 +76,7 @@ Hierdoor krijg je alle personen met die kleurcode als favoriete kleur.
 - Filteren met operatoren:
 Je kan ook complexere filters toepassen. Bijvoorbeeld, als je alle personen wilt zien wiens naam begint met de letter "K", gebruik je:
 
-```Server.js
+```Ruby
 https://fdnd.directus.app/items/person/?filter={"name":{"_starts_with":"K"}}
 ```
 De operator _starts_with zorgt ervoor dat de API alleen data teruggeeft waar de name begint met "K".
@@ -81,10 +85,33 @@ De [Directus filter rules documentatie](https://directus.io/docs/guides/connect/
 
 ***
 
-### Zoeken
+## Zoeken
+### Wat betekent zoeken?
+zoeken is een manier om snel data te vinden door een zoekterm mee te geven die in alle velden van de data worden doorzocht. Dit is ideaal als je niet precies weet welk veld de informatie bevat die je zoekt.
 
+### Hoe pas je zoeken toe in Directus?
+- Zoeken op een hobby:
+```Ruby
+https://fdnd.directus.app/items/person/?search=frisbee
+```
+Dit zorgt ervoor dat alle velden doorzocht worden naar het woord frisbee.
 
+- Zoeken op naam:
+Als ik op mijn eigen naam wil zoeken, vervang ik frisbee door Nadira
+```Ruby
+https://fdnd.directus.app/items/person/?search=Nadira
+```
 
+***
+## Het combineren van sorteren, filteren en zoeken
+Je kan deze functionaliteiten combineren in één API aanroep om zo precies de data te krijgen die je nodig hebt. Dit doe je door de query parameter met een ampersand (&) te scheiden.
 
+voorbeeld:
+Stel je wilt:
+- De data alfabetisch sorteren op naam
+- Alleen de personen wil zien wiens naam begint met "K"
+- Wil zoeken naar het word frontend in alle velden
 
-
+```Ruby
+https://fdnd.directus.app/items/person/?sort=name&filter={"name":{"_starts_with":"K"}}&search=frontend
+```
