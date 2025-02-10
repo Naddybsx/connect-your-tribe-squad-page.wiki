@@ -16,6 +16,9 @@ https://fdnd.directus.app/items/person/?sort=name
 ```
 Hier vertelt `sort=name` de API dat je de resultaten gesorteerd wil zien op basis van de `property name`.
 
+<img width="300" alt="Scherm­afbeelding 2025-02-11 om 00 00 41" src="https://github.com/user-attachments/assets/f906f7e6-5285-4edb-8f2d-29c6be777afb" />
+
+
 ## `Sorteren`
 ### Wat betekent sorteren?
 `Sorteren` betekent dat je de `volgorde` waarin de data wordt weergegeven kan aanpassen. Je kan bijvoorbeeld kiezen voor een alfabetische volgorde of op datum sorteren. Dit is handig als je snel inzicht wil krijgen in wie bovenaan of onderaan een lijst staan.
